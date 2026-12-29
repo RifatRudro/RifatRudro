@@ -1,150 +1,127 @@
 <div align="center">
 
-# Rifat Al Mamun Rudro
+<h1>Rifat Al Mamun Rudro</h1>
 
-**Lecturer and Research Associate, Department of Computer Science**<br>
-American International University-Bangladesh (AIUB)
+<p>
+<b>Lecturer and Research Associate</b><br>
+Department of Computer Science<br>
+American International University-Bangladesh (AIUB), Dhaka
+</p>
 
-Deep Learning · Computer Vision · Explainable AI · NLP · Blockchain
+<p>
+<a href="https://www.rifatrudro.xyz/">Website</a> &nbsp;|&nbsp;
+<a href="https://www.rifatrudro.xyz/Resume_Rifat_Al_Mamun_Rudro.pdf">Resume</a> &nbsp;|&nbsp;
+<a href="https://scholar.google.com/citations?user=_bBtkyIAAAAJ">Google Scholar</a> &nbsp;|&nbsp;
+<a href="https://orcid.org/0000-0002-0608-0369">ORCID</a> &nbsp;|&nbsp;
+<a href="https://www.scopus.com/authid/detail.uri?authorId=59012457900">Scopus</a> &nbsp;|&nbsp;
+<a href="https://www.linkedin.com/in/rifatrudro/">LinkedIn</a> &nbsp;|&nbsp;
+<a href="mailto:mamun.rudro@aiub.edu">Email</a>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=RifatRudro&label=PROFILE%20VIEWS&color=0969da&style=for-the-badge" alt="Live profile view count" />
-
-[![Website](https://img.shields.io/badge/Website-rifatrudro.xyz-0969da?style=flat-square)](https://www.rifatrudro.xyz/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=_bBtkyIAAAAJ)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--0608--0369-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0608-0369)
-[![Scopus](https://img.shields.io/badge/Scopus-Author_profile-E9711C?style=flat-square)](https://www.scopus.com/authid/detail.uri?authorId=59012457900)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/rifatrudro/)
-[![Email](https://img.shields.io/badge/Email-mamun.rudro@aiub.edu-444444?style=flat-square)](mailto:mamun.rudro@aiub.edu)
-
-[About](#about) · [Research map](#research-map) · [Papers](#featured-papers) · [Projects](#projects) · [Talks](#talks) · [Teaching](#teaching) · [Contact](#contact)
+<img src="https://komarev.com/ghpvc/?username=RifatRudro&label=Profile+views&color=1f3a5f&style=flat-square" alt="Live profile view count" />
 
 </div>
 
 ---
 
-## About
+## Profile
 
-Research enthusiast working on applied AI for renewable energy and healthcare. I build models that find faults in solar panels, forecast solar power, and segment medical images, and I use explainable AI to show why a model made its decision. I also design blockchain systems for records that people need to trust.
+Research enthusiast in applied artificial intelligence, with a focus on renewable energy and healthcare. My work covers deep learning, computer vision, explainable AI, natural language processing and blockchain-integrated systems. I am a member of the Ubiquitous, Cloud and Human-Computer Interaction (UCH) Research Group at AIUB, and I am establishing the Sustainable Intelligence Laboratory.
 
-- **Research group:** UCH (Ubiquitous, Cloud and Human-Computer Interaction) Research Group, AIUB
-- **Building:** Sustainable Intelligence Laboratory, focused on AI, machine learning and deep learning for renewable energy and healthcare
-- **Service:** peer reviewer for Scopus-indexed journals, and research supervisor for student groups
-- **Education:** MSc in Computer Science and BSc in Computer Science & Engineering, AIUB
+**Contents:** [Research areas](#research-areas) · [Selected publications](#selected-publications) · [Research software](#research-software) · [Talks and presentations](#talks-and-presentations) · [Academic service and teaching](#academic-service-and-teaching) · [Education](#education) · [Technical skills](#technical-skills) · [Contact](#contact)
 
-## Research map
+## Research areas
 
-```mermaid
-flowchart LR
-    R["My research"] --> E["Renewable energy"]
-    R --> H["Healthcare imaging"]
-    R --> N["NLP and explainable AI"]
-    R --> B["Blockchain systems"]
-    E --> E1["SPF-Net and SPFNet2<br/>solar panel faults"]
-    E --> E2["Solar power forecasting"]
-    H --> H1["VGG19-ResSE<br/>vitiligo lesions"]
-    H --> H2["TelLungNet<br/>lung segmentation"]
-    H --> H3["SHANet<br/>blood cell detection"]
-    N --> N1["DeepBERT-XAI<br/>sentiment analysis"]
-    B --> B1["CredChain, AMLChain,<br/>Waris-Chain, ALVChain"]
-```
+| Area | Focus | Representative work |
+|:---|:---|:---|
+| Renewable energy | Solar panel fault detection and photovoltaic power forecasting | SPF-Net, SPFNet2 |
+| Medical imaging | Segmentation, classification and detection in clinical images | VGG19-ResSE, TelLungNet, SHANet |
+| NLP and explainable AI | Interpretable language models for sentiment analysis | DeepBERT-XAI |
+| Blockchain systems | Verifiable credentials, records and financial compliance | CredChain, AMLChain, Waris-Chain, ALVChain |
 
-## Featured papers
+## Selected publications
 
-| Paper | What it does | Venue | Link |
-|---|---|---|---|
-| **SPFNet2** | Lightweight solar panel fault detection with parallel U-Net and MobileNetV3Large | Renewable Energy, 2026 | [DOI](https://doi.org/10.1016/j.renene.2026.125235) |
-| **DeepBERT-XAI** | Dual BERT sentiment analysis of airline tweets, with explanations | International Journal of Data Science and Analytics, 2025 | [DOI](https://doi.org/10.1007/s41060-025-00967-w) |
-| **VGG19-ResSE** | Segmentation and classification of vitiligo lesions | Neural Computing and Applications, 2025 | [DOI](https://doi.org/10.1007/s00521-025-11670-z) |
-| **Solar PV forecasting** | Machine learning time series model for photovoltaic power generation | International Journal of Energy Research, 2025 | [DOI](https://doi.org/10.1155/er/4092367) |
-| **SPF-Net** | Solar panel fault detection using U-Net based deep learning | Energy Reports, 2024 | [DOI](https://doi.org/10.1016/j.egyr.2024.07.044) |
+### Journal articles
+
+1. **R. A. M. Rudro**, M. H. Uddin, Z. H. Sahosh, S. Malik, S. G. Sneha, R. R. Chowdhury, and K. Nur, "SPFNet2: A lightweight solar panel fault detection framework using parallel U-Net and MobileNetV3Large," *Renewable Energy*, vol. 261, art. 125235, 2026. [[DOI]](https://doi.org/10.1016/j.renene.2026.125235) [[Code]](https://github.com/RifatRudro/SPFNet2)
+2. **R. Rudro**, K. Nur, Z. Sahosh, S. Sneha, M. H. Uddin, S. Malik, F. Sakib, and R. R. Chowdhury, "DeepBERT-XAI: A dual BERT approach with XAI for sentiment analysis of airline tweet data," *International Journal of Data Science and Analytics*, vol. 21, art. 36, 2025. [[DOI]](https://doi.org/10.1007/s41060-025-00967-w)
+3. R. Biswas, M. F. A. Al Sohan, **R. A. M. Rudro**, and S. Parvin, "VGG19-ResSE: An optimized hybrid model for accurate segmentation and classification of vitiligo lesions," *Neural Computing and Applications*, vol. 37, no. 32, pp. 27227–27248, 2025. [[DOI]](https://doi.org/10.1007/s00521-025-11670-z)
+4. A. Nahar, **R. A. M. Rudro**, M. F. A. Al Sohan, M. H. Uddin, and L. Kumar, "Forecasting solar photovoltaic power generation: A machine learning time series model approach," *International Journal of Energy Research*, 2025. [[DOI]](https://doi.org/10.1155/er/4092367)
+5. **R. A. M. Rudro**, K. Nur, M. F. A. Al Sohan, M. F. Mridha, S. Alfarhood, M. Safran, and K. Kanagarathinam, "SPF-Net: Solar panel fault detection using U-Net based deep learning image classification," *Energy Reports*, vol. 12, pp. 1580–1594, 2024. [[DOI]](https://doi.org/10.1016/j.egyr.2024.07.044)
 
 <details>
-<summary><b>More papers by topic</b> (click to expand)</summary>
+<summary><b>Conference papers and further articles</b></summary>
 
 <br>
 
-**Healthcare**
+**Conference papers**
 
-- TelLungNet: improved U-Net lung image segmentation, 2024 · [DOI](https://doi.org/10.1109/CAI59869.2024.00247)
-- Acute lymphoblastic leukemia diagnosis and subtype segmentation in blood smears using CNN and U-Net, 2025
+- **R. A. M. Rudro**, A. Alam, S. Talukder, T. Ahmed, N. Islam, and K. Nur, "TelLungNet: Enabling telemedicine utilizing an improved U-Net lung image segmentation," *IEEE Conference on Artificial Intelligence (CAI)*, Singapore, pp. 1387–1393, 2024. [[DOI]](https://doi.org/10.1109/CAI59869.2024.00247)
+- S. Mahmud, K. Biswas, A. Alam, **R. A. M. Rudro**, N. J. Anannya, I. J. Mouri, and K. Nur, "Automatic multiple choice question evaluation using Tesseract OCR and YOLOv8," *IEEE CAI*, pp. 246–252, 2024.
+- M. Hossain, **R. A. M. Rudro**, R. Razzaque, and K. Nur, "Machine learning approaches for detecting IoT botnet attacks: A comparative study of N-BaIoT dataset," 2024.
+- S. Al Ahmed, **R. A. M. Rudro**, A. J. Prity, S. Saha, N. Mansoor, and K. Nur, "CredChain: Academic and professional certificate verification system using blockchain," 2024.
+- M. F. A. Al Sohan, A. Nahar, **R. A. M. Rudro**, M. H. Uddin, M. J. A. Aurnob, and K. Nur, "AMLChain: An automated blockchain model architecture for anti-money laundering in banking industry," 2024.
+- Waris-Chain. [[IEEE Xplore]](https://ieeexplore.ieee.org/abstract/document/11153982)
 
-**Blockchain**
+**Further articles**
 
-- Waris-Chain · [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11153982)
-- CredChain: academic and professional certificate verification, 2024
-- AMLChain: automated anti-money laundering model for the banking industry, 2024
-
-**Security and software**
-
-- Machine learning approaches for detecting IoT botnet attacks (N-BaIoT dataset), 2024
-- Enhancing DDoS attack detection using machine learning, 2023
-- Software bug prediction using machine learning on the JM1 dataset, 2024
-
-**Computer vision and analytics**
-
-- Automatic multiple choice question evaluation using Tesseract OCR and YOLOv8, 2024
-- WLD-InceptionV3: urban waterlogging detection, 2024
-- Ret-DNN: deep learning for retail customer behavior analysis, 2024
+- H. Reza, N. I. Tareq, M. Rabbi, S. A. Tanim, **R. Rudro**, and K. Nur, "Acute lymphoblastic leukemia diagnosis and subtype segmentation in blood smears using CNN and U-Net," *Indonesian Journal of Electrical Engineering and Computer Science*, vol. 38, 2025.
+- **R. A. M. Rudro**, H. Uddin, M. J. A. Aurnob, K. Nur, and R. Razzaque, "Ret-DNN: Predictive analytics in retail-enhanced deep learning models for customer behavior analysis," *International Journal of Computing and Digital Systems*, 2024.
 
 </details>
 
-The full, current list is on [Google Scholar](https://scholar.google.com/citations?user=_bBtkyIAAAAJ).
+A complete and current list is available on [Google Scholar](https://scholar.google.com/citations?user=_bBtkyIAAAAJ).
 
-## Projects
+## Research software
 
-| Project | Description | Built with |
-|---|---|---|
-| [SPFNet2](https://github.com/RifatRudro/SPFNet2) | Notebooks for solar panel image segmentation and fault detection | Python, U-Net |
-| [Blood Cell Detection](https://github.com/RifatRudro/BloodCellDetection) | Blood cell detection and segmentation notebooks, part of the SHANet work in progress | Python, YOLOv12, SAM |
-| [ALVChain](https://github.com/RifatRudro/ALVChain_Blockchain) | Solidity contracts and a backend API for managing user assets and liabilities | Solidity, NestJS, PostgreSQL |
-| [Image Processing Works](https://github.com/RifatRudro/Image-Processing-Works) | Lung disease prediction, weather recognition and segmentation notebooks | Python, CNNs |
+| Repository | Description | Technologies |
+|:---|:---|:---|
+| [SPFNet2](https://github.com/RifatRudro/SPFNet2) | Solar panel image segmentation and fault detection | Python, U-Net |
+| [BloodCellDetection](https://github.com/RifatRudro/BloodCellDetection) | Blood cell detection and segmentation for SHANet (in progress) | Python, YOLOv12, SAM |
+| [ALVChain](https://github.com/RifatRudro/ALVChain_Blockchain) | Smart contracts and backend API for asset and liability records | Solidity, NestJS, PostgreSQL |
+| [Image-Processing-Works](https://github.com/RifatRudro/Image-Processing-Works) | Lung disease prediction, weather recognition and segmentation | Python, CNN |
 
-<details>
-<summary><b>Earlier work</b> (click to expand)</summary>
+## Talks and presentations
 
-<br>
+| Date | Event | Role | Topic |
+|:---|:---|:---|:---|
+| Feb 2027 (upcoming) | The Future Energy Summit 2027, Los Angeles (online) | Invited speaker | Solar PV power forecasting |
+| Dec 2026 | ICMSE 2026 (online) | Keynote speaker | SPFNet2 |
+| Oct 2026 | IEEE TENCON 2026, Bali | Paper presentation | ALISD-Net |
+| 2026 | ICBDCM-2026 | Keynote speaker | – |
 
-- [Machine Learning](https://github.com/RifatRudro/Machine-Learning-): classification and credit card fraud detection in Python
-- [Java Mobile Banking System](https://github.com/RifatRudro/Java-Project): desktop banking application in Java
+## Academic service and teaching
 
-</details>
+- **Peer review:** reviewer for Scopus-indexed journals and conferences
+- **Supervision:** student research groups at AIUB
+- **Courses:** Web Technologies (CSC 3215), Theory of Computation (CSC 3113)
 
-## Talks
+## Education
 
-- **Upcoming, February 2027:** The Future Energy Summit 2027, Los Angeles (invited speaker, online), on solar PV power forecasting
-- **December 2026:** ICMSE 2026 (keynote, online), on SPFNet2
-- **October 2026:** ALISD-Net, presented at IEEE TENCON 2026, Bali
-- **2026:** ICBDCM-2026 (keynote)
+| Degree | Institution | Year | Thesis |
+|:---|:---|:---|:---|
+| MSc in Computer Science | AIUB | 2025 | ProteinAngleFold: multi-head attention for protein structure prediction |
+| BSc in Computer Science and Engineering | AIUB | 2023 | Machine learning strategies for investigating suspected credit card fraud |
 
-## Teaching
+## Technical skills
 
-- Web Technologies (CSC 3215)
-- Theory of Computation (CSC 3113)
-
-## Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+- **Programming:** Python, Java, C++, C#, JavaScript, PHP
+- **AI and vision:** U-Net, YOLO, BERT, CNN architectures, explainable AI
+- **Blockchain:** Solidity, Ethereum, Hyperledger, Web3
+- **Research writing:** LaTeX (IEEE, ACM and Elsevier formats)
 
 <details>
-<summary><b>Live GitHub activity</b> (click to expand)</summary>
+<summary><b>GitHub activity</b></summary>
 
 <br>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RifatRudro&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=RifatRudro&layout=compact&hide_border=true" alt="Most used languages" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=RifatRudro&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=RifatRudro&layout=compact&hide_border=true" alt="Most used languages" />
 </div>
 
 </details>
 
 ## Contact
 
-I welcome research collaboration, reviewing invitations and talks on AI for energy and healthcare. Write to me at [mamun.rudro@aiub.edu](mailto:mamun.rudro@aiub.edu).
+For research collaboration, peer review or speaking invitations, please write to [mamun.rudro@aiub.edu](mailto:mamun.rudro@aiub.edu).
