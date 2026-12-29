@@ -9,13 +9,13 @@ American International University-Bangladesh (AIUB), Dhaka
 </p>
 
 <p>
-<a href="https://www.rifatrudro.xyz/">Website</a> &nbsp;|&nbsp;
-<a href="https://www.rifatrudro.xyz/Resume_Rifat_Al_Mamun_Rudro.pdf">Resume</a> &nbsp;|&nbsp;
-<a href="https://scholar.google.com/citations?user=_bBtkyIAAAAJ">Google Scholar</a> &nbsp;|&nbsp;
-<a href="https://orcid.org/0000-0002-0608-0369">ORCID</a> &nbsp;|&nbsp;
-<a href="https://www.scopus.com/authid/detail.uri?authorId=59012457900">Scopus</a> &nbsp;|&nbsp;
-<a href="https://www.linkedin.com/in/rifatrudro/">LinkedIn</a> &nbsp;|&nbsp;
-<a href="mailto:mamun.rudro@aiub.edu">Email</a>
+<a href="https://www.rifatrudro.xyz/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Website-1f3a5f?style=flat-square" alt="Website" /></a>
+<a href="https://www.rifatrudro.xyz/Resume_Rifat_Al_Mamun_Rudro.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%84_Resume-1f3a5f?style=flat-square" alt="Resume" /></a>
+<a href="https://scholar.google.com/citations?user=_bBtkyIAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-1f3a5f?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+<a href="https://orcid.org/0000-0002-0608-0369"><img src="https://img.shields.io/badge/ORCID-1f3a5f?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+<a href="https://www.scopus.com/authid/detail.uri?authorId=59012457900"><img src="https://img.shields.io/badge/Scopus-1f3a5f?style=flat-square&logo=scopus&logoColor=white" alt="Scopus" /></a>
+<a href="https://www.linkedin.com/in/rifatrudro/"><img src="https://img.shields.io/badge/%F0%9F%92%BC_LinkedIn-1f3a5f?style=flat-square" alt="LinkedIn" /></a>
+<a href="mailto:mamun.rudro@aiub.edu"><img src="https://img.shields.io/badge/%F0%9F%93%A7_Email-1f3a5f?style=flat-square" alt="Email" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=RifatRudro&label=Profile+views&color=1f3a5f&style=flat-square" alt="Live profile view count" />
@@ -24,22 +24,22 @@ American International University-Bangladesh (AIUB), Dhaka
 
 ---
 
-## Profile
+## 👤 Profile
 
 Research enthusiast in applied artificial intelligence, with a focus on renewable energy and healthcare. My work covers deep learning, computer vision, explainable AI, natural language processing and blockchain-integrated systems. I am a member of the Ubiquitous, Cloud and Human-Computer Interaction (UCH) Research Group at AIUB, and I am establishing the Sustainable Intelligence Laboratory.
 
-**Contents:** [Research areas](#research-areas) · [Selected publications](#selected-publications) · [Research software](#research-software) · [Talks and presentations](#talks-and-presentations) · [Academic service and teaching](#academic-service-and-teaching) · [Education](#education) · [Technical skills](#technical-skills) · [Contact](#contact)
+**Contents:** [Research areas](#-research-areas) · [Selected publications](#-selected-publications) · [Research software](#-research-software) · [Talks and presentations](#-talks-and-presentations) · [Academic service and teaching](#-academic-service-and-teaching) · [Education](#-education) · [Technical skills](#-technical-skills) · [Contact](#-contact)
 
-## Research areas
+## 🔬 Research areas
 
 | Area | Focus | Representative work |
 |:---|:---|:---|
-| Renewable energy | Solar panel fault detection and photovoltaic power forecasting | SPF-Net, SPFNet2 |
-| Medical imaging | Segmentation, classification and detection in clinical images | VGG19-ResSE, TelLungNet, SHANet |
-| NLP and explainable AI | Interpretable language models for sentiment analysis | DeepBERT-XAI |
-| Blockchain systems | Verifiable credentials, records and financial compliance | CredChain, AMLChain, Waris-Chain, ALVChain |
+| ☀️ Renewable energy | Solar panel fault detection and photovoltaic power forecasting | SPF-Net, SPFNet2 |
+| 🩺 Medical imaging | Segmentation, classification and detection in clinical images | VGG19-ResSE, TelLungNet, SHANet |
+| 💬 NLP and explainable AI | Interpretable language models for sentiment analysis | DeepBERT-XAI |
+| 🔗 Blockchain systems | Verifiable credentials, records and financial compliance | CredChain, AMLChain, Waris-Chain, ALVChain |
 
-## Selected publications
+## 📄 Selected publications
 
 ### Journal articles
 
@@ -72,7 +72,7 @@ Research enthusiast in applied artificial intelligence, with a focus on renewabl
 
 A complete and current list is available on [Google Scholar](https://scholar.google.com/citations?user=_bBtkyIAAAAJ).
 
-## Research software
+## 💻 Research software
 
 | Repository | Description | Technologies |
 |:---|:---|:---|
@@ -81,7 +81,7 @@ A complete and current list is available on [Google Scholar](https://scholar.goo
 | [ALVChain](https://github.com/RifatRudro/ALVChain_Blockchain) | Smart contracts and backend API for asset and liability records | Solidity, NestJS, PostgreSQL |
 | [Image-Processing-Works](https://github.com/RifatRudro/Image-Processing-Works) | Lung disease prediction, weather recognition and segmentation | Python, CNN |
 
-## Talks and presentations
+## 🎤 Talks and presentations
 
 | Date | Event | Role | Topic |
 |:---|:---|:---|:---|
@@ -90,20 +90,24 @@ A complete and current list is available on [Google Scholar](https://scholar.goo
 | Oct 2026 | IEEE TENCON 2026, Bali | Paper presentation | ALISD-Net |
 | 2026 | ICBDCM-2026 | Keynote speaker | – |
 
-## Academic service and teaching
+## 🏫 Academic service and teaching
 
 - **Peer review:** reviewer for Scopus-indexed journals and conferences
 - **Supervision:** student research groups at AIUB
 - **Courses:** Web Technologies (CSC 3215), Theory of Computation (CSC 3113)
 
-## Education
+## 🎓 Education
 
 | Degree | Institution | Year | Thesis |
 |:---|:---|:---|:---|
 | MSc in Computer Science | AIUB | 2025 | ProteinAngleFold: multi-head attention for protein structure prediction |
 | BSc in Computer Science and Engineering | AIUB | 2023 | Machine learning strategies for investigating suspected credit card fraud |
 
-## Technical skills
+## 🧰 Technical skills
+
+<p>
+<img src="https://skillicons.dev/icons?i=py,java,cpp,cs,js,php,tensorflow,opencv,solidity,nestjs,postgres,docker,latex&perline=13" alt="Python, Java, C++, C#, JavaScript, PHP, TensorFlow, OpenCV, Solidity, NestJS, PostgreSQL, Docker, LaTeX" />
+</p>
 
 - **Programming:** Python, Java, C++, C#, JavaScript, PHP
 - **AI and vision:** U-Net, YOLO, BERT, CNN architectures, explainable AI
@@ -122,6 +126,6 @@ A complete and current list is available on [Google Scholar](https://scholar.goo
 
 </details>
 
-## Contact
+## 📫 Contact
 
 For research collaboration, peer review or speaking invitations, please write to [mamun.rudro@aiub.edu](mailto:mamun.rudro@aiub.edu).
